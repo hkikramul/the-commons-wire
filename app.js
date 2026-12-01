@@ -33,17 +33,26 @@
       link.href = link.href.replace(/\?lang=(bn|en)$/, '?lang=en');
     }
   }
-  if (new URLSearchParams(location.search).get('lang') === 'en') {
-    const applyWhenEnglish = () => {
-      if (document.documentElement.dataset.edition === 'en' || document.documentElement.lang.startsWith('en')) {
-        applyEnglishPageMetadata();
+  const originalTitle = document.title;
+  const metadata = [...document.querySelectorAll('meta[name="description"], meta[property="og:title"], meta[property="og:description"]')]
+    .map(element => [element, element.content]);
+  function syncEdition() {
+    if (document.documentElement.lang === 'en') {
+      applyEnglishPageMetadata();
+    } else {
+      document.title = originalTitle;
+      for (const [element, content] of metadata) element.content = content;
+      for (const link of document.querySelectorAll('a[href*="reuse-privacy.html"], a[href*="accessibility.html"]')) {
+        link.href = link.href.replace(/\?lang=en$/, '?lang=bn');
       }
-    };
-    const metadataObserver = new MutationObserver(applyWhenEnglish);
-    metadataObserver.observe(document.documentElement, {attributes: true, attributeFilter: ['data-edition', 'lang']});
-    metadataObserver.observe(document.querySelector('title'), {childList: true, subtree: true, characterData: true});
-    applyWhenEnglish();
+    }
+    updateSearch();
   }
+  new MutationObserver(syncEdition).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['lang']
+  });
+  syncEdition();
 
   document.querySelector('#share-link')?.addEventListener('click', async event => {
     event.preventDefault();
