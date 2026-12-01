@@ -13,7 +13,17 @@ const source=lang==='bn'?document.documentElement.dataset.translationBn:document
 if(lang==='bn'&&!source)return;
 if(lang==='en'&&!source&&!location.pathname.startsWith('/making-sense/')&&!location.pathname.startsWith('/east-bengal-renaissance/'))return;
 const shared=lang==='bn'?null:'/assets/translations/shared.json';
-Promise.all([(shared?fetch(shared).then(r=>r.ok?r.json():{}):Promise.resolve({})),(source?fetch(source).then(r=>{if(!r.ok)throw Error();return r.json()}):Promise.resolve({}))]).then(([common,specific])=>{
+const embedded = lang === 'en' && document.getElementById('english-edition-dictionary');
+const dictionaries = embedded
+  ? Promise.resolve().then(() => [{}, JSON.parse(embedded.textContent)])
+  : Promise.all([
+      shared ? fetch(shared).then(r => r.ok ? r.json() : {}) : {},
+      source ? fetch(source).then(r => {
+        if (!r.ok) throw new Error('Translation could not load');
+        return r.json();
+      }) : {}
+    ]);
+dictionaries.then(([common,specific])=>{
  const dictionary={...common,...specific};window.siteTranslation=dictionary;
  const skip=e=>e?.closest('script,style,code,pre,textarea,input,.site-tools,[data-no-translate]');
  function translate(root){
