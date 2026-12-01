@@ -23,7 +23,8 @@
   search?.addEventListener('input', updateSearch);
 
   function applyEnglishPageMetadata() {
-    document.title = 'The Commons Wire | Grassroots media for working people';
+    const title = 'The Commons Wire | Grassroots media for working people';
+    if (document.title !== title) document.title = title;
     const description = 'Independent, grassroots multimedia journalism centered on working people, public accountability, and evidence. Reader-supported funding is in development; no corporate, PAC, or party money.';
     document.querySelector('meta[name="description"]')?.setAttribute('content', description);
     document.querySelector('meta[property="og:title"]')?.setAttribute('content', 'The Commons Wire — News from the ground up');
