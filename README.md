@@ -1,12 +1,15 @@
 # The Commons Wire
 
-Independent, grassroots multimedia journalism for working people.
+Independent international journalism, built from the ground up and accountable to working people.
 
-## Editorial approach
-We are not politically neutral: our reporting centers working people and the public interest. We do not endorse political parties or candidates. Our analysis is informed by dialectical materialism, social democracy, and democratic socialism; reporting, opinion, satire, and comedy should be clearly labeled. We aim to show sources, explain uncertainty, and correct errors visibly.
+## Editorial standard
 
-## Funding
-This outlet is independently run. We do not take corporate, PAC, or party funding. Reader support is planned, but donations are not currently being accepted. Funding disclosures will be published when support begins.
+The public site is English-only. Coverage starts with people directly affected by an issue and connects their experience to documents, data, history and institutional accountability. Reporting, analysis, opinion and satire are labeled distinctly. Sources, uncertainty and corrections should be visible. The publication does not endorse political parties or candidates.
 
-## Publishing
-This repository contains the static site published through GitHub Pages. The apex custom domain is configured in `CNAME`. Articles are available in Bangla and English where translations are published.
+## Independence
+
+The Commons Wire does not accept corporate, PAC or political-party funding. Reader support is planned, but donations are not currently being accepted.
+
+## Site
+
+This static website is published through GitHub Pages. English pages are the canonical public editions. Legacy Bangla URLs redirect readers to their English counterparts.
