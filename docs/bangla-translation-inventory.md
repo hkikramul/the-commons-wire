@@ -4,8 +4,6 @@ English remains the primary drafting language. Each new public article and publi
 
 ## Completed
 
-- `analysis/cultural-stages-mass-organization-left-politics-en.html` → `bn/analysis/cultural-stages-mass-organization-left-politics-bn.html`
-
 - `analysis/cht-historical-politics-peace-settlement-en.html` → `bn/analysis/cht-historical-politics-peace-settlement-bn.html`
 - `index.html` → `bn/index.html` (translated landing page and available Bangla index)
 - `editorial-standards.html` → `bn/editorial-standards.html`
