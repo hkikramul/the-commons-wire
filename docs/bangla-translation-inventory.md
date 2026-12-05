@@ -4,6 +4,8 @@ English remains the primary drafting language. Each new public article and publi
 
 ## Completed
 
+- `editorial/why-identity-matters-indigenous-peoples-en.html` → `bn/editorial/why-identity-matters-indigenous-peoples-bn.html`
+
 - `analysis/cht-historical-politics-peace-settlement-en.html` → `bn/analysis/cht-historical-politics-peace-settlement-bn.html`
 - `index.html` → `bn/index.html` (translated landing page and available Bangla index)
 - `editorial-standards.html` → `bn/editorial-standards.html`
@@ -20,7 +22,6 @@ English remains the primary drafting language. Each new public article and publi
 - `analysis/propaganda-as-a-counter-narrative-en.html`
 - `analysis/securiport-bangladesh-border-system-en.html`
 - `analysis/shahbag-shapla-working-class-unity-protocol-en.html`
-- `editorial/hill-tracts-hatichhara-accountability-peace-en.html`
 - `editorial/saudi-executions-migrant-workers-en.html`
 - `editorial/symbols-class-geopolitics-en.html`
 - `reporting/basad-barishal-anniversary-manish-chakraborty-mayor-candidate-en.html`
