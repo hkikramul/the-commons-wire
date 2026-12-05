@@ -4,7 +4,7 @@ Independent international journalism, built from the ground up and accountable t
 
 ## Editorial standard
 
-The public site is English-only. Coverage starts with people directly affected by an issue and connects their experience to documents, data, history and institutional accountability. Reporting, analysis, editorials, opinion, fact-checks and satire are labeled according to the public guide at `/editorial-standards.html`. Sources, uncertainty and corrections should be visible. The publication does not endorse political parties or candidates.
+English is the primary drafting language, and every substantive article is published with a complete, edited Bangla translation by default. The English homepage is the primary landing page; `/bn/` is the Bangla section. Coverage starts with people directly affected by an issue and connects their experience to documents, data, history and institutional accountability. Reporting, analysis, editorials, opinion, fact-checks and satire are labeled according to the public guide at `/editorial-standards.html`. Sources, uncertainty and corrections should be visible in both editions. The publication does not endorse political parties or candidates.
 
 ## Independence
 
