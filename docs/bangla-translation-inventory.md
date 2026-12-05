@@ -27,3 +27,9 @@ English remains the primary drafting language. Each new public article and publi
 - `reporting/basad-barishal-anniversary-manish-chakraborty-mayor-candidate-en.html`
 
 When a translation is added, update this inventory and convert any legacy Bangla redirect for that article into a link to the real translation. Do not label an English-only archive page as translated.
+
+
+## Added 5 December 2026
+
+- `analysis/cht-strongest-indigenous-case-en.html` — The Chittagong Hill Tracts: The Strongest Indigenous Case, 1900–1997. English original published with a complete Bangla edition.
+- `bn/analysis/cht-strongest-indigenous-case-bn.html` — পার্বত্য চট্টগ্রাম: আদিবাসী অধিকারের পক্ষে শক্তিশালী ঐতিহাসিক যুক্তি, ১৯০০–১৯৯৭.
