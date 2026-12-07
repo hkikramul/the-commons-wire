@@ -164,7 +164,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .home-quote{margin:0 0 1.5rem;padding:clamp(1.2rem,3vw,2rem);background:var(--soft);border-top:3px solid var(--red);border-bottom:1px solid var(--line);text-align:center}
 .home-quote blockquote{max-width:950px;margin:.2rem auto 0;font:750 clamp(1.35rem,3vw,2.2rem)/1.4 var(--serif);letter-spacing:-.02em}
 .home-quote blockquote p{margin:.35rem 0 1rem}
-.home-quote blockquote [lang="bn"]{line-height:1.55}
 .home-quote .quote-source{max-width:900px;margin:.6rem auto 0;color:var(--muted);font:600 .72rem/1.55 var(--sans)}
 .home-quote .quote-source a{text-underline-offset:3px}
 .home-quote .quote-source a:hover{color:var(--red)}
