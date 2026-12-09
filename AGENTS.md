@@ -1,5 +1,7 @@
 # The Commons Wire: English-first, with Bangla editions
 
+Scope (owner decision, 9 December 2026): The Commons Wire publishes working-class political news only: reporting, news analysis, editorials and opinion on current politics, fact-checks and labelled satire. Research essays, critiques of books and essays, and history go to East Bengal Renaissance (https://hkikramul.github.io/east-bengal-renaissance/); natural science goes to Biggan Jiggasha (https://hkikramul.github.io/biggan-jiggasha/). Pieces moved out leave a forwarding page at their old URL.
+
 The Commons Wire publishes in English as its primary edition. Since December 2026 the owner has approved Bangla editions: when the owner asks for an article in both languages, publish a full Bangla version alongside the English one. Do not add a Bangla version on your own initiative, and do not add a site-wide language selector.
 
 Bangla edition rules:
