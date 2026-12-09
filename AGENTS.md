@@ -1,17 +1,24 @@
-# The Commons Wire: English-language publication
+# The Commons Wire: English-first, with Bangla editions
 
-The Commons Wire publishes in English. English is the only public edition and there is no Bangla language selector or translated edition. Former Bangla URLs redirect to the corresponding English pages. Do not add Bangla translations, language switches or bilingual homepage listings unless the owner explicitly changes this policy.
+The Commons Wire publishes in English as its primary edition. Since December 2026 the owner has approved Bangla editions: when the owner asks for an article in both languages, publish a full Bangla version alongside the English one. Do not add a Bangla version on your own initiative, and do not add a site-wide language selector.
 
-Write clear, conventional English for an international readership. Preserve accurate source titles, names, quotations and terms in their original language when needed for evidence or attribution, with an English explanation where useful. Keep every page independently readable without JavaScript, use the correct `lang="en"` attribute, and maintain English metadata, canonical URLs and accessible navigation.
+Bangla edition rules:
+- Path: `/bn/<section>/<slug>-bn.html`, matching the English `/<section>/<slug>-en.html`. Use `lang="bn"` on the Bangla page and `lang="en"` on the English page.
+- Each version links to the other near the top (article masthead and meta line) and in the sources note, and both carry `<link rel="alternate" hreflang="en|bn">` tags. Each page's canonical URL is its own.
+- The Bangla page uses the same banner, sources, visual and corrections as the English one, with Bangla labels, captions and text equivalents. Keep source titles in their original language. Mark any Bangla translation of an English quotation as The Commons Wire's translation; never present it as an official translation.
+- Homepage: one listing per article, in English, with a secondary "বাংলায় পড়ুন" link to the Bangla version.
+- Legacy `/bn/` pages that currently redirect to English stay as redirects unless the owner asks for a Bangla version of that article.
 
-For all new publication content, assign one clear banner—Reporting, Analysis, Editorial, Opinion, Fact-check or Satire—and use it consistently in the English article and homepage listing. Follow the definitions on /editorial-standards.html. Prepare English publication copy with visible sources, accurate metadata and an accessible reading experience. Do not imply field reporting, interviews or community participation that did not take place.
+Write clear, conventional English for an international readership, and clear, standard Bangla (cholito bhasha) for the Bangla edition. Preserve accurate source titles, names, quotations and terms in their original language when needed for evidence or attribution, with an explanation where useful. Keep every page independently readable without JavaScript, use the correct `lang` attribute, and maintain metadata, canonical URLs and accessible navigation.
+
+For all new publication content, assign one clear banner—Reporting, Analysis, Editorial, Opinion, Fact-check or Satire—and use it consistently in the article, its Bangla edition if any, and the homepage listing. Follow the definitions on /editorial-standards.html. Prepare publication copy with visible sources, accurate metadata and an accessible reading experience. Do not imply field reporting, interviews or community participation that did not take place.
 
 ## Visual journalism and sustainable editorial workflow
 Every substantive English article must have at least one meaningful, accessible, in-body explanatory visual: process diagram, evidence map, timeline, comparison, conceptual illustration, or a sourced data chart. Choose the form based on the article, never add decorative graphics merely to satisfy a check. Use semantic HTML/CSS or accessible SVG for editorial diagrams, with clear English labels, title, caption and a textual equivalent; use real, credited or licensed photography when relevant. No AI-generated fake photography. Data graphics must identify source, units, population, dates, uncertainty and limits where applicable. Conceptual diagrams must be labeled as conceptual rather than empirical or proven causal models. Preserve author attribution, quotations, archival photographs, citations and meaning. Do not silently edit third-party writing or fabricate translations or data.
 
 Use /assets/editorial-visuals.css and a figure with class editorial-visual (and data-editorial-visual specifying type). Follow docs/editorial-workflow.md. Prepare the English article and its visual, cross-link both, check mobile reading and accessibility, then publish on request. Produce short social and Substack copy and a photocard when requested or useful; do not publish to external platforms without a request. Maintain the existing low-frequency editorial schedule. Never interpret this workflow as permission to generate or publish articles independently.
 
-For the legacy archive, preserve English URLs and content unless a substantive revision is requested. Former Bangla edition URLs should redirect to their corresponding English page and should not display a language switch or translated text. Keep sources, credits, dates, corrections and substantive update notes. Do not report a page as revised without making the actual change.
+For the legacy archive, preserve English URLs and content unless a substantive revision is requested. Former Bangla edition URLs redirect to their corresponding English page; replace a redirect with a real Bangla page only when the owner asks for that article in Bangla. Keep sources, credits, dates, corrections and substantive update notes. Do not report a page as revised without making the actual change.
 
 ## Standing free-expression and safety standard
 
