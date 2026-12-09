@@ -1,10 +1,10 @@
 # The Commons Wire
 
-Independent international journalism, built from the ground up and accountable to working people.
+Working-class political news: independent international journalism, built from the ground up and accountable to working people. Research essays and critiques are published by East Bengal Renaissance; natural science by Biggan Jiggasha.
 
 ## Editorial standard
 
-The Commons Wire publishes in English. English is the only public edition; the site has no Bangla translations or language selector. Former `/bn/` URLs redirect to the matching English pages. Coverage starts with people directly affected by an issue and connects their experience to documents, data, history and institutional accountability. Reporting, analysis, editorials, opinion, fact-checks and satire are labeled according to the public guide at `/editorial-standards.html`. Sources, uncertainty and corrections should be visible. The publication does not endorse political parties or candidates.
+The Commons Wire publishes in English first, with full Bangla editions at `/bn/<section>/<slug>-bn.html` where the owner has asked for them (see AGENTS.md). There is no site-wide language selector. Coverage starts with people directly affected by an issue and connects their experience to documents, data, history and institutional accountability. Reporting, analysis, editorials, opinion, fact-checks and satire are labeled according to the public guide at `/editorial-standards.html`. Sources, uncertainty and corrections should be visible. The publication does not endorse political parties or candidates.
 
 ## Independence
 
@@ -12,4 +12,4 @@ The Commons Wire does not accept corporate, PAC or political-party funding. Read
 
 ## Site
 
-This static website is published through GitHub Pages. English pages are the canonical public editions. Legacy Bangla URLs redirect readers to their English counterparts.
+This static website is published through GitHub Pages. Each edition has its own canonical URL. Legacy Bangla URLs without a Bangla edition redirect to the English page.
