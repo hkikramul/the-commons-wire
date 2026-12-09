@@ -1,6 +1,6 @@
 # The Commons Wire
 
-Working-class political news: independent international journalism, built from the ground up and accountable to working people. Research essays and critiques are published by East Bengal Renaissance; natural science by Biggan Jiggasha.
+Working-class political news: independent international journalism, built from the ground up and accountable to working people. Research essays and critiques are published by East Bengal Renaissance; natural science by East Bengal Bijnan Parishad.
 
 ## Editorial standard
 
