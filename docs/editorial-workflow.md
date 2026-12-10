@@ -8,7 +8,7 @@ The Commons Wire publishes in English as its primary edition. When the owner ask
 4. Explain the material conditions: who makes decisions, who does the work, who benefits, who bears the costs, and what choices people have.
 5. Include relevant competing explanations and acknowledge limits in the evidence. Do not assume causal relationships without support.
 6. Cite sources close to the claims they support. Preserve accurate quotations, dates, image credits and corrections. Retain a source's original-language title or quotation when accuracy requires it, and explain it in English.
-7. Use a meaningful, accessible visual when it adds explanatory value. Label conceptual illustrations as conceptual; do not present generated imagery as documentary photography. Data graphics must state sources, units, dates and uncertainty.
+7. Use a visual only when it gives information the text cannot give as well (data, chronology, map, claim table, authentic photograph); no visual is required, and editorials, opinion and satire normally have none. Never add generic flowcharts, framework boxes or decorative cards. Label conceptual illustrations as conceptual; do not present generated imagery as documentary photography. Data graphics must state sources, units, dates and uncertainty.
 8. Keep pages independently readable without JavaScript, with metadata in the page's language, stable canonical URLs, responsive styles and keyboard-accessible navigation. Add `hreflang` alternates and a link to the other version only when an article has both English and Bangla editions; do not add a site-wide language selector.
 9. Correct errors visibly and explain substantive updates. Do not publish to social platforms automatically.
 
