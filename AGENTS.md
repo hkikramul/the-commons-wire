@@ -1,6 +1,8 @@
 # The Commons Wire: English-first, with Bangla editions
 
-Scope (owner decision, 9 December 2026): The Commons Wire publishes working-class political news only: reporting, news analysis, editorials and opinion on current politics, fact-checks and labelled satire. Research essays, critiques of books and essays, and history go to East Bengal Renaissance (https://hkikramul.github.io/east-bengal-renaissance/); natural science goes to Biggan Jiggasha (https://hkikramul.github.io/biggan-jiggasha/). Pieces moved out leave a forwarding page at their old URL.
+Scope (owner decision, 9 December 2026): The Commons Wire publishes working-class political news only: reporting, news analysis, editorials and opinion on current politics, fact-checks and labelled satire. Research essays, critiques of books and essays, and history go to East Bengal Renaissance (https://hkikramul.github.io/east-bengal-renaissance/); natural science goes to East Bengal Bijnan Parishad (https://hkikramul.github.io/bijnan-parishad/). Pieces moved out leave a forwarding page at their old URL.
+
+After publishing, moving or retiring any page, run `python3 scripts/build_seo.py` to rebuild sitemap.xml, feed.xml, robots.txt and the NewsArticle structured data, and commit the result with the article.
 
 The Commons Wire publishes in English as its primary edition. Since December 2026 the owner has approved Bangla editions: when the owner asks for an article in both languages, publish a full Bangla version alongside the English one. Do not add a Bangla version on your own initiative, and do not add a site-wide language selector.
 
@@ -24,7 +26,7 @@ For the legacy archive, preserve English URLs and content unless a substantive r
 
 ## Standing free-expression and safety standard
 
-Apply this as a standing editorial and community-participation filter across East Bengal Renaissance, Biggan Jiggasha and The Commons Wire. Keep the publications' positions and editorial classifications transparent; openness to participation is not endorsement of a participant's views.
+Apply this as a standing editorial and community-participation filter across East Bengal Renaissance, East Bengal Bijnan Parishad and The Commons Wire. Keep the publications' positions and editorial classifications transparent; openness to participation is not endorsement of a participant's views.
 
 - Welcome good-faith disagreement, pointed criticism, questions and competing political, religious and social viewpoints. Do not exclude, reject or block a participant solely because they hold fascist or fascist-enabling views, or because an account is new, pseudonymous, private or locked. Consider participation case by case where safety or context requires it.
 - Distinguish pseudonymity from impersonation or deception. Do not treat privacy alone as evidence of bad faith.
@@ -39,7 +41,7 @@ Use this standard in future writing and revisions. Do not mass-rewrite unrelated
 
 ## Indigenous-centred historical and anthropological analysis
 
-Apply this filter to historical, anthropological, and Indigenous-related writing across East Bengal Renaissance, Biggan Jiggasha, and The Commons Wire. Use this guiding principle: “Study Indigenous history through the changing relations among land, labour, culture and state power, while allowing the people whose history is being studied to shape the questions, interpretation and use of the research.”
+Apply this filter to historical, anthropological, and Indigenous-related writing across East Bengal Renaissance, East Bengal Bijnan Parishad, and The Commons Wire. Use this guiding principle: “Study Indigenous history through the changing relations among land, labour, culture and state power, while allowing the people whose history is being studied to shape the questions, interpretation and use of the research.”
 
 - Treat Indigenous peoples as diverse, changing political communities, not as timeless, isolated cultures or only as victims. Do not assume a single Indigenous worldview or speak for a whole community.
 - Trace how land, labour, livelihood, customary institutions, culture, and state power interact and change over time. Identify who controls resources and decisions, who benefits, who bears costs, and how communities exercise agency.
