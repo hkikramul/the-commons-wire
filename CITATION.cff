@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you cite The Commons Wire, please cite the article you used and this archive."
+title: "The Commons Wire"
+type: dataset
+authors:
+  - family-names: "Khan"
+    given-names: "Md. Ikramul Haq"
+abstract: "The Commons Wire is an independent working-class political news publication in English and Bangla: reporting, analysis, editorials, opinion, fact-checks and labelled satire. This archive holds the complete static website."
+license: CC-BY-NC-ND-4.0
+url: "https://thecommonswire.com/"
+repository-code: "https://github.com/hkikramul/the-commons-wire"
+keywords:
+  - journalism
+  - working class
+  - labour
+  - Bangladesh
+  - political news
+  - Bangla

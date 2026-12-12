@@ -13,3 +13,7 @@ The Commons Wire does not accept corporate, PAC or political-party funding. Read
 ## Site
 
 This static website is published through GitHub Pages. Each edition has its own canonical URL. Legacy Bangla URLs without a Bangla edition redirect to the English page.
+
+## Preservation and license
+
+Original writing and graphics are licensed under CC BY-NC-ND 4.0 (see LICENSE and /reuse-privacy.html). The site is kept free and online through GitHub Pages, the Wayback Machine, Software Heritage and Zenodo; PRESERVATION.md explains where, and what a successor should do if the domain lapses.
