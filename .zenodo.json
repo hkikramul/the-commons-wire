@@ -1,0 +1,17 @@
+{
+  "title": "The Commons Wire: complete website archive",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "<p>The Commons Wire is an independent working-class political news publication in English and Bangla: reporting, analysis, editorials, opinion, fact-checks and labelled satire. Each version of this record is a complete copy of the static website, which can be opened from a local folder in any web browser.</p><p>Live site: https://thecommonswire.com/ (fallback: https://hkikramul.github.io/the-commons-wire/).</p>",
+  "creators": [
+    { "name": "Khan, Md. Ikramul Haq" }
+  ],
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["journalism", "working class", "labour", "Bangladesh", "political news", "Bangla"],
+  "related_identifiers": [
+    { "identifier": "https://thecommonswire.com/", "relation": "isIdenticalTo", "scheme": "url" },
+    { "identifier": "https://github.com/hkikramul/the-commons-wire", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}

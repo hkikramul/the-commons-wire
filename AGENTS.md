@@ -2,6 +2,8 @@
 
 Scope (owner decision, 9 December 2026): The Commons Wire publishes working-class political news only: reporting, news analysis, editorials and opinion on current politics, fact-checks and labelled satire. Research essays, critiques of books and essays, and history go to East Bengal Renaissance (https://hkikramul.github.io/east-bengal-renaissance/); natural science goes to East Bengal Bijnan Parishad (https://hkikramul.github.io/bijnan-parishad/). Pieces moved out leave a forwarding page at their old URL.
 
+Use relative internal links (`../style.css`, not `/style.css`) so the site keeps working at its free GitHub address and in archive copies; `python3 scripts/portable_links.py` converts any root-relative links and `--check` lists them. See PRESERVATION.md.
+
 After publishing, moving or retiring any page, run `python3 scripts/build_seo.py` to rebuild sitemap.xml, feed.xml, robots.txt and the NewsArticle structured data, and commit the result with the article.
 
 The Commons Wire publishes in English as its primary edition. Since December 2026 the owner has approved Bangla editions: when the owner asks for an article in both languages, publish a full Bangla version alongside the English one. Do not add a Bangla version on your own initiative, and do not add a site-wide language selector.
