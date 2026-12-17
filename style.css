@@ -1,3 +1,8 @@
+/* Self-hosted Bangla fonts (SIL OFL, assets/fonts) so Bangla text renders the same on every device */
+@font-face{font-family:"CW Bengali Serif";src:url("assets/fonts/noto-serif-bengali-400.woff2") format("woff2");font-weight:100 500;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+25CC,U+A8F1}
+@font-face{font-family:"CW Bengali Serif";src:url("assets/fonts/noto-serif-bengali-700.woff2") format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+25CC,U+A8F1}
+@font-face{font-family:"CW Bengali Sans";src:url("assets/fonts/noto-sans-bengali-400.woff2") format("woff2");font-weight:100 500;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+25CC,U+A8F1}
+@font-face{font-family:"CW Bengali Sans";src:url("assets/fonts/noto-sans-bengali-700.woff2") format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+25CC,U+A8F1}
 :root {
   --paper: #f7f5ef;
   --ink: #1d2020;
@@ -7,8 +12,8 @@
   --card: #fffefa;
   --line: #d7d3ca;
   --soft: #eeece5;
-  --serif: Georgia, "Times New Roman", serif;
-  --sans: Inter, "Segoe UI", Arial, sans-serif;
+  --serif: Georgia, "CW Bengali Serif", "Times New Roman", serif;
+  --sans: Inter, "Segoe UI", Arial, "CW Bengali Sans", sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:2rem}
