@@ -95,6 +95,15 @@
   html[lang="bn"] .metric-grid strong{letter-spacing:0;line-height:1.25}
   html[lang="bn"] .evidence-row{grid-template-columns:minmax(7.5rem, auto) 1fr}
   @media(max-width:600px){html[lang="bn"] .article-heading h1{font-size:clamp(1.9rem,8vw,2.9rem)}html[lang="bn"] .metric-grid strong{font-size:1.8rem}html[lang="bn"] .evidence-row{grid-template-columns:1fr}}
+  .accountability-quote{padding:1.2rem 0 1.35rem;border-bottom:1px solid var(--line);margin:0 0 1rem}
+  .accountability-quote blockquote{margin:0;font:700 clamp(1.6rem,4.5vw,2.55rem)/1.5 var(--serif);color:var(--red)}
+  .accountability-quote p{font:500 .9rem/1.8 var(--sans);margin:.35rem 0}
+  .accountability-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.5rem;margin:1.1rem 0;font-family:var(--sans)}
+  .accountability-grid details{border-top:1px solid var(--line);padding:.8rem 0}
+  .accountability-grid summary{cursor:pointer;font-weight:700;line-height:1.65;min-height:44px;display:list-item;padding:.4rem 0}
+  .accountability-grid p{font-size:.88rem;line-height:1.8;margin:.5rem 0}
+  @media(max-width:600px){.accountability-grid{grid-template-columns:1fr}}
+  @media print{.accountability-grid details>*{display:block!important}}
 </style>
   <script type="application/ld+json" id="ld-article">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "আক্রমণের মুখে সংবাদমাধ্যম: এক বছরেও অভিযোগপত্র নেই", "description": "দ্য ডেইলি স্টার ও প্রথম আলোতে হামলার প্রমাণ পর্যালোচনা: নয়টি অতিক্রান্ত সময়সীমা, ৪০ জন গ্রেপ্তার, কোনো মামলাতেই অভিযোগপত্র নেই।", "inLanguage": "bn", "url": "https://thecommonswire.com/bn/analysis/press-under-attack-accountability-bn.html", "mainEntityOfPage": "https://thecommonswire.com/bn/analysis/press-under-attack-accountability-bn.html", "isAccessibleForFree": true, "articleSection": "Analysis", "publisher": {"@type": "NewsMediaOrganization", "name": "The Commons Wire", "url": "https://thecommonswire.com/"}, "author": {"@type": "NewsMediaOrganization", "name": "The Commons Wire", "url": "https://thecommonswire.com/"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "image": ["https://thecommonswire.com/assets/share-card.jpg"]}</script>
   <!-- seo:social --><meta property="og:image" content="https://thecommonswire.com/assets/share-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Commons Wire"><meta property="og:locale" content="bn_BD"><meta property="article:published_time" content="2026-12-19"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" hreflang="x-default" href="https://thecommonswire.com/analysis/press-under-attack-accountability-en.html"><link rel="alternate" type="application/rss+xml" title="The Commons Wire" href="https://thecommonswire.com/feed.xml"><!-- /seo:social -->
@@ -112,7 +121,7 @@
 <p class="article-deck">দ্য ডেইলি স্টার ও প্রথম আলোতে অগ্নিসংযোগের ঘটনায় সংবাদকর্মীদের জীবন বিপন্ন হয়েছিল। এক বছর পরও আদালতের নথি উদ্ধৃত করে প্রকাশিত সংবাদে দেখা যাচ্ছে, বারবার সময়সীমা পেছালেও কোনো মামলাতেই অভিযোগপত্র জমা পড়েনি। প্রমাণ থেকে কী জানা যাচ্ছে, আর কোন প্রশ্নগুলোর উত্তর এখনো মেলেনি?</p>
 <div class="article-meta"><span>দ্য কমন্স ওয়্যার ডেস্ক</span><time datetime="2026-12-19">১৯ ডিসেম্বর ২০২৬</time><span>তথ্য হালনাগাদের সর্বশেষ দিন: ১৯ ডিসেম্বর ২০২৬</span><a href="../../analysis/press-under-attack-accountability-en.html" hreflang="en" lang="en">Read in English</a></div>
 </header>
-<nav class="case-nav" aria-label="অনুসন্ধানের বিভাগ"><a href="#cases">মামলার অগ্রগতি</a><a href="#deadlines">অতিক্রান্ত সময়সীমা</a><a href="#arrests">গ্রেপ্তারের হিসাব</a><a href="#evidence">প্রমাণের তালিকা</a><a href="#sources">উৎস ও সীমাবদ্ধতা</a></nav>
+<nav class="case-nav" aria-label="অনুসন্ধানের বিভাগ"><a href="#cases">মামলার অগ্রগতি</a><a href="#deadlines">অতিক্রান্ত সময়সীমা</a><a href="#arrests">গ্রেপ্তারের হিসাব</a><a href="#accountability">রাষ্ট্রীয় জবাবদিহি</a><a href="#evidence">প্রমাণের তালিকা</a><a href="#sources">উৎস ও সীমাবদ্ধতা</a></nav>
 <article class="article-prose">
 <p>২০২৫ সালের ডিসেম্বরে ঢাকায় দুটি প্রধান সংবাদপ্রতিষ্ঠানের সাংবাদিক, উৎপাদন বিভাগের কর্মী ও অন্য কর্মচারীদের জীবন ও জীবিকা আক্রমণের মুখে পড়েছিল। দুই পত্রিকাই ব্যাপক ক্ষয়ক্ষতি এবং সংবাদ প্রকাশের কাজে বিঘ্নের কথা জানিয়েছে। এই হামলা ছিল নির্ভয়ে তথ্য পাওয়ার জনগণের অধিকারের ওপরও আঘাত। দ্য ডেইলি স্টার নিজেদের তথ্যপ্রমাণনির্ভর বিবরণ প্রকাশ করেছে; প্রথম আলো ও অন্য সংবাদমাধ্যমের প্রতিবেদনেও ঘটনার মৌলিক তথ্যের সমর্থন মেলে।<sup><a href="#src-1">১</a>, <a href="#src-2">২</a>, <a href="#src-3">৩</a></sup></p>
 
@@ -168,6 +177,25 @@
 <figcaption>দ্য ডেইলি স্টার প্রকাশিত আদালতের নথিনির্ভর দুই মামলার সম্মিলিত হিসাব। প্রতিটি সময়কালের গ্রেপ্তারের সংখ্যা ৪০ দিয়ে ভাগ করে শতাংশ নির্ণয় করা হয়েছে। এগুলো গ্রেপ্তারের হার বা অভিযুক্ত অংশগ্রহণকারীদের আনুমানিক অনুপাত নয়। দুটি মামলার আলাদা তালিকায় একই ব্যক্তি থাকতে পারেন, তাই সেসব সংখ্যা সরাসরি যোগ করা যাবে না। <a href="#src-4">উৎস ৪</a>; <a href="#src-5">উৎস ৫</a>।</figcaption>
 </figure>
 
+<h2 id="accountability">‘স্যার ঘুমাচ্ছেন’: রাষ্ট্রীয় ব্যর্থতা ও জবাবদিহি</h2>
+<figure class="editorial-visual" data-editorial-visual="state-accountability">
+<div class="accountability-quote">
+<blockquote>“Sir is sleeping.”</blockquote>
+<p><strong>‘স্যার ঘুমাচ্ছেন।’</strong> — নিউ এজ সম্পাদক নুরুল কবিরের সাক্ষ্য অনুযায়ী তৎকালীন প্রধান উপদেষ্টার সামরিক সচিবের বক্তব্য। <a href="#src-1">[১]</a></p>
+</div>
+<p>দ্য ডেইলি স্টারকে দেওয়া সাক্ষাৎকারে কবির জানিয়েছেন, তিনি প্রধান উপদেষ্টা মুহাম্মদ ইউনূসের সঙ্গে যোগাযোগ করতে গিয়ে ওই উত্তর পান। কবিরের বর্ণনা অনুযায়ী, পরে তাঁদের কথোপকথনে ইউনূস জানান যে তিনি দুই সংবাদপত্রের ওপর হামলার খবর জানতেন না এবং প্রয়োজনীয় ব্যবস্থা নেওয়ার কথা বলেন। পত্রিকাটি ইউনূসের বক্তব্য চেয়ে সাড়া পায়নি বলে জানিয়েছে। একই অনুসন্ধানে তৎকালীন আইন উপদেষ্টা আসিফ নজরুল সিদ্ধান্ত গ্রহণের দায়িত্ব নিয়ে অনিশ্চয়তার কথা বলেন এবং সরকারের ব্যর্থতা স্বীকার করেন।</p>
+<p class="source-limits"><strong>প্রমাণের অবস্থান:</strong> প্রকাশিত সাক্ষ্য ও সংশ্লিষ্ট ব্যক্তির বক্তব্য। দ্য কমন্স ওয়্যার স্বাধীনভাবে ফোন রেকর্ড বা সরকারি নথি যাচাই করেনি। ইচ্ছাকৃত নিষ্ক্রিয়তা, প্রশাসনিক অদক্ষতা ও তথ্যপ্রবাহের ব্যর্থতা এক বিষয় নয়।</p>
+<span class="ev-title">কোন চারটি প্রশ্নের জবাব প্রয়োজন?</span>
+<p class="source-limits">প্রতিটি প্রশ্ন খুলে প্রয়োজনীয় নথি ও যাচাইয়ের পথ দেখুন।</p>
+<div class="accountability-grid">
+<details><summary>গোয়েন্দা ও সতর্কতা ব্যবস্থা</summary><p>আগাম হুমকির বিষয়ে দায়িত্বপ্রাপ্ত সংস্থাগুলো কী জানত? যাচাইয়ের জন্য হুমকি মূল্যায়ন, সংশ্লিষ্ট দপ্তরের লিখিত সতর্কবার্তা ও ব্রিফিংয়ের নথি প্রয়োজন।</p></details>
+<details><summary>সরকারপ্রধানকে অবহিত করা</summary><p>সংকটের খবর ঊর্ধ্বতন কর্তৃপক্ষকে জানাতে কী ব্যবস্থা ছিল? যোগাযোগের নীতিমালা, দায়িত্ব বণ্টন ও ফোন রেকর্ড যাচাই করা জরুরি।</p></details>
+<details><summary>প্রশাসনিক নির্দেশ ও সমন্বয়</summary><p>সিদ্ধান্ত নেওয়ার ক্ষমতা কার কাছে ছিল এবং তা কার্যকর হয়েছিল কি না? লিখিত নির্দেশ, দায়িত্ব বণ্টন ও সংশ্লিষ্ট কর্মকর্তাদের স্বাধীন সাক্ষ্য প্রয়োজন।</p></details>
+<details><summary>রাজনৈতিক ও প্রাতিষ্ঠানিক দায়</summary><p>প্রতিরোধ ও সুরক্ষার ব্যর্থতার কারণ কী ছিল? স্বাধীন তদন্তে অবহেলা, অদক্ষতা ও সম্ভাব্য ইচ্ছাকৃত নিষ্ক্রিয়তার প্রশ্নগুলো আলাদাভাবে মূল্যায়ন করা প্রয়োজন।</p></details>
+</div>
+<figcaption>উৎস: <a href="https://campaign.thedailystar.net/the-daily-star-fire/">দ্য ডেইলি স্টারের অনুসন্ধান</a>, বিশেষত নুরুল কবির ও আসিফ নজরুলের প্রকাশিত সাক্ষাৎকার। ওপরের চারটি প্রশ্ন দ্য কমন্স ওয়্যার ডেস্কের বিশ্লেষণ; কোনো ব্যক্তির অপরাধমূলক দায়ের সিদ্ধান্ত নয়।</figcaption>
+</figure>
+
 <h2 id="evidence">প্রমাণের তালিকা: কী প্রতিষ্ঠিত, কী নয়?</h2>
 <p>দ্য ডেইলি স্টার ও ডিসমিসল্যাব <strong>৩,০৬৪টি ফেসবুক পোস্ট</strong> বিশ্লেষণ করে অনলাইনে সমন্বয় ও উসকানির সঙ্গে সংগতিপূর্ণ কিছু প্রবণতার কথা জানিয়েছে। এই সংখ্যা গবেষণার জন্য পর্যালোচিত পোস্টের মোট সংখ্যা; অপরাধী বা সহিংস পোস্টের সংখ্যা নয়। শুধু অনলাইন কার্যকলাপ দিয়ে কোনো ব্যক্তির অপরাধমূলক দায়, নির্দেশনার সম্পূর্ণ কাঠামো কিংবা অর্থায়নের সম্পর্ক প্রতিষ্ঠা করা যায় না।<sup><a href="#src-7">৭</a></sup></p>
 <figure class="editorial-visual" data-editorial-visual="evidence-register">
@@ -178,12 +206,14 @@
 <button type="button" data-filter="reported" aria-pressed="false">উৎসের দাবি</button>
 <button type="button" data-filter="open" aria-pressed="false">অমীমাংসিত</button>
 </div>
-<p id="evidence-summary" class="evidence-summary" aria-live="polite">৬টি দাবি · সবগুলো দেখানো হচ্ছে</p>
+<p id="evidence-summary" class="evidence-summary" aria-live="polite">৮টি দাবি · সবগুলো দেখানো হচ্ছে</p>
 <ul class="evidence-list">
 <li class="evidence-row" data-status="documented"><span class="evidence-status">নথিসমর্থিত</span><div><h3>দুই সংবাদপত্রের কার্যালয়ে অগ্নিসংযোগ ও ব্যাপক ক্ষয়ক্ষতি হয়েছে।</h3><p>ক্ষতিগ্রস্ত প্রতিষ্ঠানগুলোর নথি এবং অন্য সংবাদমাধ্যমের প্রতিবেদন ঘটনার মৌলিক তথ্য ও সাংবাদিকতার কাজে বিঘ্নের বিষয়ে একমত। <a href="#src-1">[১]</a> <a href="#src-2">[২]</a> <a href="#src-3">[৩]</a></p></div></li>
 <li class="evidence-row" data-status="documented"><span class="evidence-status">নথিসমর্থিত</span><div><h3>দুটি মামলার তদন্তই অসম্পূর্ণ রয়েছে।</h3><p>আদালত ও পুলিশের নথি উদ্ধৃত করে প্রকাশিত প্রতিবেদনে নয়টি অতিক্রান্ত সময়সীমা এবং নির্ধারিত সর্বশেষ দিন পর্যন্ত কোনো মামলায় অভিযোগপত্র না দেওয়ার তথ্য রয়েছে। <a href="#src-4">[৪]</a> <a href="#src-6">[৬]</a></p></div></li>
 <li class="evidence-row" data-status="reported"><span class="evidence-status reported">উৎসের দাবি</span><div><h3>অনলাইনে সমন্বয় ও উসকানির প্রমাণ রয়েছে।</h3><p>দ্য ডেইলি স্টার–ডিসমিসল্যাবের গবেষণায় ফেসবুক পোস্টগুলোর মধ্যে সংগঠিত কার্যকলাপের প্রবণতার কথা বলা হয়েছে। আমরা নিজেরা সেই বিশ্লেষণ পুনরুৎপাদন করিনি বা সম্পূর্ণ ডেটাসেট পর্যালোচনা করিনি। <a href="#src-7">[৭]</a></p></div></li>
 <li class="evidence-row" data-status="reported"><span class="evidence-status reported">উৎসের দাবি</span><div><h3>হুমকি মোকাবিলায় প্রাতিষ্ঠানিক প্রতিক্রিয়া অপর্যাপ্ত ছিল।</h3><p>ক্ষতিগ্রস্ত সংবাদপত্রটি সরকারি সুরক্ষা ব্যবস্থার ব্যর্থতার অভিযোগ তুলেছে; সংবাদমাধ্যমের স্বাধীনতাবিষয়ক যৌথ বিবৃতিতেও রাষ্ট্র ও অনলাইন প্ল্যাটফর্মের ভূমিকা নিয়ে উদ্বেগ প্রকাশ করা হয়েছে। নির্দিষ্ট দায়িত্ব প্রতিষ্ঠা করতে স্বাধীন অনুসন্ধান প্রয়োজন। <a href="#src-1">[১]</a> <a href="#src-8">[৮]</a></p></div></li>
+<li class="evidence-row" data-status="reported"><span class="evidence-status reported">উৎসের দাবি</span><div><h3>সরকারপ্রধানকে অবহিত করার ব্যবস্থায় ব্যর্থতার অভিযোগ রয়েছে।</h3><p>নুরুল কবিরের প্রকাশিত সাক্ষ্যের ভিত্তিতে এই প্রশ্ন উঠেছে। সংশ্লিষ্ট যোগাযোগ ও সরকারি নথি স্বাধীনভাবে যাচাই করা হয়নি। <a href="#accountability">বিশদ</a> <a href="#src-1">[১]</a></p></div></li>
+<li class="evidence-row" data-status="open"><span class="evidence-status open">অমীমাংসিত</span><div><h3>নিষ্ক্রিয়তা কি অবহেলা, সমন্বয়হীনতা, নাকি ইচ্ছাকৃত ছিল?</h3><p>প্রকাশ্য সাক্ষ্য প্রশ্নটি উত্থাপন করে, কিন্তু কোনো নির্দিষ্ট উদ্দেশ্য বা অপরাধমূলক দায় প্রতিষ্ঠা করে না। স্বাধীন তদন্ত, দায়িত্ব বণ্টনের নথি ও সংশ্লিষ্ট পক্ষের বক্তব্য প্রয়োজন। <a href="#accountability">বিশদ</a> <a href="#src-1">[১]</a></p></div></li>
 <li class="evidence-row" data-status="open"><span class="evidence-status open">অমীমাংসিত</span><div><h3>কে বা কারা সহিংসতা সংগঠিত করেছে, অর্থায়ন করেছে কিংবা নির্দেশ দিয়েছে?</h3><p>পর্যালোচিত প্রকাশ্য নথি থেকে দায়িত্বের সম্পূর্ণ কাঠামো প্রতিষ্ঠিত হয় না। স্বচ্ছ তদন্ত ও বিচারিক সিদ্ধান্ত প্রয়োজন। <a href="#src-4">[৪]</a></p></div></li>
 <li class="evidence-row" data-status="open"><span class="evidence-status open">অমীমাংসিত</span><div><h3>বারবার বিলম্বের কারণ কী?</h3><p>পুলিশ অসম্পূর্ণ প্রমাণ বিশ্লেষণের কথা বলেছে; প্রকাশিত সংবাদে প্রশাসনিক নির্দেশনা নিয়েও প্রশ্ন উঠেছে। পর্যালোচিত উৎসে চূড়ান্ত কোনো সিদ্ধান্ত নেই। <a href="#src-4">[৪]</a> <a href="#src-5">[৫]</a></p></div></li>
 </ul>
@@ -203,7 +233,7 @@
 <li id="src-6"><a href="https://www.thedailystar.net/news/crime-justice/news/probe-attacks-star-prothom-alo-gets-ninth-extension-4334396" lang="en">The Daily Star, court report on the ninth extension, 27 November 2026.</a></li>
 <li id="src-7"><a href="https://www.thedailystar.net/news/investigative-stories/news/mob-attacks-star-prothom-alo-scripted-4113416" lang="en">The Daily Star/Dismislab, joint social-media analysis, February 2026.</a></li>
 <li id="src-8"><a href="https://cpj.org/wp-content/uploads/2025/12/12_22-Joint-Statement-on-Attacks-on-Freedom-of-Expression-and-Democratic-Participation-in-Bangladesh.pdf" lang="en">Joint statement on attacks on freedom of expression and democratic participation in Bangladesh, 22 December 2025.</a> সিপিজে ও অন্যান্য স্বাক্ষরকারী সংস্থা।</li>
-</ol><p class="source-note"><a href="../../analysis/press-under-attack-accountability-en.html" hreflang="en" lang="en">English edition and sources</a>। বাংলা সংস্করণে বিশ্লেষণ ও উৎসবিবরণ অনূদিত হয়েছে; মূল উৎসের শিরোনাম রাখা হয়েছে।</p></section>
+</ol><p class="source-note"><a href="../../analysis/press-under-attack-accountability-en.html" hreflang="en" lang="en">English edition and sources</a>। বাংলা সংস্করণে মূল বিশ্লেষণ ও উৎসবিবরণের পাশাপাশি রাষ্ট্রীয় জবাবদিহি বিষয়ে একটি অতিরিক্ত অংশ রয়েছে; মূল উৎসের শিরোনাম রাখা হয়েছে।</p></section>
 <aside class="editorial-note"><h2>পদ্ধতি, সীমাবদ্ধতা ও হালনাগাদ</h2><p>এটি প্রকাশিত প্রমাণের ডেস্কভিত্তিক দৃশ্যায়ন ও পর্যালোচনা; নিজস্ব ফরেনসিক পুনর্গঠন বা নতুন মাঠপর্যায়ের তদন্ত নয়। প্রকাশিত সংবাদ, উৎসের অনুসন্ধান এবং মানবাধিকারবিষয়ক বিবৃতির ওপর এটি নির্ভর করেছে। মামলার নথি, ফুটেজ কিংবা সামাজিক যোগাযোগমাধ্যমের সম্পূর্ণ ডেটাসেটে আমাদের স্বাধীন প্রবেশাধিকার ছিল না; পুলিশ, সরকার বা মেটার নতুন বক্তব্যও সংগ্রহ করা হয়নি। প্রকাশিত পুলিশের বক্তব্য ওপরে অন্তর্ভুক্ত রয়েছে। দণ্ডিত হননি এমন কোনো ব্যক্তিকে অপরাধী হিসেবে চিহ্নিত করা হয়নি। সংখ্যাগুলো উল্লিখিত তারিখ পর্যন্ত প্রযোজ্য; পরবর্তী বিচারিক অগ্রগতি যাচাই করে সম্পাদকীয়ভাবে হালনাগাদ করতে হবে। <a href="../../editorial-policy.html#corrections">সংশোধন নীতি</a>।</p></aside>
 </article>
 </main>
