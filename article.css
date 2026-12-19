@@ -3,3 +3,20 @@
 /* Readable measure: keep running text near 65-75 characters per line (WCAG 1.4.8) */
 .article-prose :lang(bn),.article-prose:lang(bn){line-height:1.95}
 .article-footer .standards-link{font-weight:700}
+
+/* A lighter article masthead and a generous reading measure. */
+.article-mast{padding-block:1.5rem;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.article-brand{flex-wrap:wrap;gap:.5rem .7rem}
+.article-brand strong{background:transparent;color:var(--ink);padding:0;font:700 clamp(1.45rem,3vw,2.15rem)/1.16 var(--serif);letter-spacing:-.025em}
+.article-brand span{font-weight:500}
+.article-mast nav{font-weight:600;flex-wrap:wrap}
+.article-page{max-width:850px;padding-top:clamp(2.5rem,6vw,5rem)}
+.article-heading h1{font-weight:700;letter-spacing:-.025em;line-height:1.2;color:var(--ink);text-wrap:balance}
+.article-kicker{text-transform:none;letter-spacing:.045em;font-weight:650}
+.article-prose{font-size:1.08rem;line-height:1.92;max-width:70ch;overflow-wrap:break-word}
+.article-prose>p{margin:1.4rem 0}
+.article-prose h2{font-weight:700;color:var(--red);border-top-color:var(--line);margin-top:2.65rem}
+.article-prose a{color:var(--red);text-underline-offset:.18em}
+.article-sources{border-left:3px solid #92ab99;border-radius:4px;padding:1.3rem 1.4rem}
+.article-footer a{font-weight:650}
+@media(max-width:600px){.article-prose{font-size:1.02rem;line-height:1.9}.article-heading h1{font-size:clamp(2rem,8.3vw,3rem)}}
