@@ -20,3 +20,9 @@
 .article-sources{border-left:3px solid #92ab99;border-radius:4px;padding:1.3rem 1.4rem}
 .article-footer a{font-weight:650}
 @media(max-width:600px){.article-prose{font-size:1.02rem;line-height:1.9}.article-heading h1{font-size:clamp(2rem,8.3vw,3rem)}}
+
+/* Bangla: looser leading for conjuncts and vowel signs; no tracking on Bangla labels */
+:lang(bn) .article-heading h1{line-height:1.4;letter-spacing:0}
+.article-page:lang(bn) .article-prose{font-size:1.14rem}
+:lang(bn) .article-prose h2{line-height:1.5;letter-spacing:0}
+:lang(bn) .article-kicker,:lang(bn) .article-meta{letter-spacing:0}
