@@ -15,3 +15,7 @@ The Commons Wire publishes in English as its primary edition. When the owner ask
 ## Editorial sustainability
 
 Maintain the existing low-frequency publishing pace. Prefer useful, accurate work that readers can verify and that the editor can sustain.
+
+## Grassroots commissioning priority
+
+Prioritize reporting and analysis on community life, sustainable agriculture, land and rivers, ecosystems, rural and urban labour, public services and accountability. Apply the same evidence standards to community initiatives affiliated with the broader publishing network as to any other subject. No implied partnership, field visit or organized activity; no treatment of advocacy as neutral news. Preserve the newsroom's independent judgment, English-first policy and sustainable publishing pace.

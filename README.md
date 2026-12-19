@@ -1,6 +1,6 @@
 # The Commons Wire
 
-Working-class political news: independent international journalism, built from the ground up and accountable to working people. Research essays and critiques are published by East Bengal Renaissance; natural science by East Bengal Bijnan Parishad.
+Independent grassroots political journalism for working people, with a focus on the Bengal delta: agriculture, land, rivers, ecosystems, wages, livelihoods, community cooperation, public services and democratic rights. [East Bengal Renaissance](https://hkikramul.github.io/east-bengal-renaissance/index-en.html#grassroots) leads the shared research and action agenda; [East Bengal Bijnan Parishad](https://hkikramul.github.io/bijnan-parishad/#grassroots-science) supports public science. The Commons Wire preserves independent reporting and editorial judgment.
 
 ## Editorial standard
 
