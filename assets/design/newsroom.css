@@ -17,13 +17,13 @@
 :root[data-site="cw"]{
  --w-serif:"Source Serif 4","CW Bengali Serif",Georgia,"Times New Roman",serif;
  --w-sans:"Source Sans 3","CW Bengali Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
- --w-paper:#fbfaf7;--w-surface:#ffffff;--w-sunk:#f1efe9;--w-ink:#15191a;--w-ink-2:#4d5456;--w-rule:#dedbd3;--w-rule-strong:#b8b4a9;
+ --w-paper:#ffffff;--w-surface:#ffffff;--w-sunk:#f4f4f2;--w-ink:#1a1a1a;--w-ink-2:#52575a;--w-rule:#e2e2df;--w-rule-strong:#c4c4c0;
  --w-brand:#0e4a4e;--w-accent:#a0391f;--w-link:#0d5a60;--w-focus:#c98a1a;--w-tint:#e3eeee;
  --w-measure:41rem;--w-page:1200px;--w-gutter:clamp(16px,4.5vw,44px);
  color-scheme:light;background:var(--w-paper);-webkit-text-size-adjust:100%;text-size-adjust:100%;
 }
 @media (prefers-color-scheme:dark){
- :root[data-site="cw"]{color-scheme:dark;--w-paper:#111414;--w-surface:#181c1c;--w-sunk:#1d2222;--w-ink:#ecefee;--w-ink-2:#b4bcbc;--w-rule:#2e3535;--w-rule-strong:#4a5353;--w-brand:#9fd3d6;--w-accent:#f0a487;--w-link:#93d0d4;--w-focus:#eabd63;--w-tint:#1b2b2c}
+ :root[data-site="cw"]{color-scheme:dark;--w-paper:#141414;--w-surface:#1b1b1b;--w-sunk:#202020;--w-ink:#e9e9e7;--w-ink-2:#b5b5b1;--w-rule:#2f2f2f;--w-rule-strong:#4a4a4a;--w-brand:#9fd3d6;--w-accent:#f0a487;--w-link:#93d0d4;--w-focus:#eabd63;--w-tint:#1b2b2c}
 }
 
 /* ---------- Base ---------- */
@@ -167,3 +167,27 @@
 
 :root[data-site="cw"] .latest-section{padding-top:4px!important;margin-top:0!important}
 :root[data-site="cw"] .front-page{padding-top:0!important}
+
+/* ---------- Calm pass (Dec 2026 revision) ---------- */
+/* Dark hero banners become light like the rest of the page. */
+:root[data-site="cw"] section.hero:not(#_){background:var(--w-sunk)!important;color:var(--w-ink)!important;box-shadow:none!important;border-radius:0!important}
+:root[data-site="cw"] section.hero :is(h1,h2,p,span,a,div):not(#_){color:var(--w-ink)!important}
+:root[data-site="cw"] :is(.skip-link,.skip):focus{background:var(--w-surface)!important;color:var(--w-ink)!important}
+/* Dark mode: legacy boxes and tables go dark with light text; chart panels stay light with dark text. */
+@media (prefers-color-scheme:dark){
+ :root[data-site="cw"] :is(.skip-link,.skip){background:var(--w-surface)!important;color:var(--w-ink)!important}
+ :root[data-site="cw"] :is(table,thead,tbody,tr,th,td,caption,.callout,.party-shift,.share-copy,aside,details,blockquote,figure):not(:is(.editorial-visual,.chart-card,.data-figure,.chart)):not(:is(.editorial-visual,.chart-card,.data-figure,.chart) *){background-color:transparent!important;border-color:var(--w-rule)!important}
+ :root[data-site="cw"] :is(th,.callout,.share-copy):not(:is(.editorial-visual,.chart-card,.data-figure,.chart) *){background-color:var(--w-sunk)!important}
+ :root[data-site="cw"] :is(table,th,td,caption,.callout,.party-shift,.share-copy,aside,details,blockquote,figcaption) :is(*):not(:is(.editorial-visual,.chart-card,.data-figure,.chart) *):not(svg *),
+ :root[data-site="cw"] :is(th,td,caption,figcaption):not(:is(.editorial-visual,.chart-card,.data-figure,.chart) *){color:var(--w-ink)!important}
+ :root[data-site="cw"] :is(.editorial-visual,.chart-card,.data-figure,.chart){background-color:#f7f7f5!important}
+ :root[data-site="cw"] :is(.editorial-visual,.chart-card,.data-figure,.chart) :is(p,li,td,th,figcaption,caption,span,strong,b,em,i,h2,h3,h4,small,cite,div,button:not([aria-pressed="true"]):not(.is-active):not(.on),label):not(#_){color:#1a1a1a!important}
+ :root[data-site="cw"] :is(.editorial-visual,.chart-card,.data-figure,.chart) a:not(#_){color:#0d5a60!important}
+ :root[data-site="cw"] main :is(p,li,span,small,div):not(:is(.editorial-visual,.chart-card,.data-figure,.chart) *):not(svg *):not([class*="kicker"]):not([class*="category"]){color:inherit}
+}
+@media (prefers-color-scheme:dark){
+ :root[data-site="cw"] main :is(strong,b,span,blockquote,button:not([aria-pressed="true"]):not(.is-active):not(.on)):not(.editorial-visual *):not(.chart-card *):not(svg *):not([class*="kicker"]):not(#_){color:var(--w-ink)!important}
+ :root[data-site="cw"] main button:not([aria-pressed="true"]):not(.is-active):not(.on):not(.editorial-visual *):not(.chart-card *){background-color:transparent!important;border-color:var(--w-rule-strong)!important}
+ :root[data-site="cw"] .front-kicker:not(#_){color:var(--w-accent)!important}
+ :root[data-site="cw"] .editorial-visual blockquote:not(#_){color:#1a1a1a!important}
+}

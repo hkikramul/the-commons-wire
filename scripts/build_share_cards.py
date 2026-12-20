@@ -26,13 +26,13 @@ SKIP_DIRS = {".git", "docs", "scripts", "assets"}
 
 TEMPLATE = """<!doctype html><html lang="{lang}" data-site="cw"><head><meta charset="utf-8">
 <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/design/newsroom.css"><style>
-html,body{{margin:0!important;background:#fbfaf7!important;color:#15191a!important;width:1200px;height:630px;overflow:hidden}}
-body{{background:#fbfaf7;color:#15191a;display:flex;flex-direction:column;justify-content:space-between}}
+html,body{{margin:0!important;background:#ffffff!important;color:#1a1a1a!important;width:1200px;height:630px;overflow:hidden}}
+body{{background:#ffffff;color:#1a1a1a;display:flex;flex-direction:column;justify-content:space-between}}
 .top{{padding:56px 72px 0;display:flex;justify-content:space-between;align-items:flex-start;gap:40px}}
 .mark{{font:800 44px/1 var(--w-serif);letter-spacing:-.02em;border-bottom:6px solid #a0391f;padding-bottom:6px}}
 .label{{font:800 22px/1.3 var(--w-sans);color:#0e4a4e;letter-spacing:{ls};text-transform:{tt};text-align:right;max-width:520px}}
 h1{{margin:0;padding:0 72px;font:700 {size}px/{lh} var(--w-serif);letter-spacing:{hls};display:-webkit-box;-webkit-line-clamp:{clamp};-webkit-box-orient:vertical;overflow:hidden}}
-.foot{{background:#f1efe9;color:#15191a;border-top:1px solid #dedbd3;padding:22px 72px;display:flex;justify-content:space-between;font:650 22px var(--w-sans)}}
+.foot{{background:#f4f4f2;color:#1a1a1a;border-top:1px solid #e2e2df;padding:22px 72px;display:flex;justify-content:space-between;font:650 22px var(--w-sans)}}
 .foot span:last-child{{color:#0e4a4e}}
 </style></head><body>
 <div class="top"><div class="mark">The Commons Wire</div><div class="label">{label}</div></div>

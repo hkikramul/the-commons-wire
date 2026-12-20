@@ -7,3 +7,8 @@
 - Identity: near-white paper, black headline ink, a clay-red label colour for content banners (Reporting, Analysis, Editorial...), deep river teal for links.
 - Front page: the newest story leads at full width, the rest follow in a two-column ruled grid; the mission statement follows the news.
 - Dark mode follows the reader's system setting; charts keep a light panel so their colours stay as published.
+
+## Calm reading revision (December 2026)
+- White pages and neutral near-black text; colour is kept for links and category labels.
+- Dark hero banners render as light panels. Dark mode uses neutral greys; chart panels stay light.
+- A Playwright contrast audit over every page found no text below 3:1 in light or dark mode after this pass (two remaining reports are tool false positives on CSS color() values that are in fact dark text on white).
