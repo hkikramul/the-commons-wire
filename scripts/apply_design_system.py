@@ -9,7 +9,7 @@ Run after publishing a page:  python3 scripts/apply_design_system.py
 import os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION = "20261221"
+VERSION = "20261222"
 LINK_RE = re.compile(r'<link rel="stylesheet" href="[./]*assets/design/newsroom\.css[^"]*">')
 
 

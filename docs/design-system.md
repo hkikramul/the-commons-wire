@@ -12,3 +12,6 @@
 - White pages and neutral near-black text; colour is kept for links and category labels.
 - Dark hero banners render as light panels. Dark mode uses neutral greys; chart panels stay light.
 - A Playwright contrast audit over every page found no text below 3:1 in light or dark mode after this pass (two remaining reports are tool false positives on CSS color() values that are in fact dark text on white).
+
+## International newspaper theme (December 2026)
+- Layout follows the conventions of major English-language newspapers: a deep-navy masthead band (#0f2240) with a large white serif wordmark, a darker navigation bar, coloured section kickers, a highlighted lead story and a ruled grid. Own colours and type; no other newspaper's branding.
