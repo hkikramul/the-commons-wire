@@ -6,6 +6,8 @@ Use relative internal links (`../style.css`, not `/style.css`) so the site keeps
 
 After publishing, moving or retiring any page, run `python3 scripts/build_seo.py` to rebuild sitemap.xml, feed.xml, robots.txt and the NewsArticle structured data, and commit the result with the article.
 
+Before build_seo.py, run `python3 scripts/build_share_cards.py` to make the page's own 1200x630 share card in assets/share/ (build_seo.py keeps an editor-set og:image). It needs Python Playwright and Chrome.
+
 The Commons Wire publishes in English as its primary edition. Since December 2026 the owner has approved Bangla editions: when the owner asks for an article in both languages, publish a full Bangla version alongside the English one. Do not add a Bangla version on your own initiative, and do not add a site-wide language selector.
 
 Bangla edition rules:
