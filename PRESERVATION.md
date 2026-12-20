@@ -1,7 +1,7 @@
 # Keeping The Commons Wire free and online permanently
 
-The owner, Md. Ikramul Haq Khan, wants The Commons Wire to stay free for
-everyone to read, including after his death. This file says where copies are
+The owner, who publishes anonymously through the editorial desk, wants The
+Commons Wire to stay free for everyone to read, including after their death. This file says where copies are
 kept, what happens if the paid domain lapses, and what a successor should do.
 
 ## Addresses
@@ -39,9 +39,9 @@ The license already lets anyone copy and share the work free of charge, word
 for word, for non-commercial purposes, with credit. Some uses need written
 permission: commercial use, and translations or other altered versions.
 
-While Md. Ikramul Haq Khan is alive, he gives that permission. After his
-death, or if he can no longer act, permission may be given by his literary
-executor:
+While the owner is alive, they give that permission through the editorial
+desk. After their death, or if they can no longer act, permission may be
+given by their literary executor:
 
 - **Literary executor:** _(name to be added by the owner)_
 - **How to reach them:** _(contact to be added by the owner)_
