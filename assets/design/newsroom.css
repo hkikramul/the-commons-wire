@@ -191,3 +191,35 @@
  :root[data-site="cw"] .front-kicker:not(#_){color:var(--w-accent)!important}
  :root[data-site="cw"] .editorial-visual blockquote:not(#_){color:#1a1a1a!important}
 }
+
+/* ======================================================================
+   International newspaper theme (Dec 2026)
+   Layout conventions of major English-language newspapers: a deep-navy
+   masthead band with a large white serif wordmark, a navigation bar,
+   coloured section kickers and a lead-plus-grid front page. Own colours.
+   ====================================================================== */
+:root[data-site="cw"]{--w-band:#0f2240;--w-band-2:#0a1930;--w-band-muted:#c9d3e3;--w-hl:#ffd27a}
+:root[data-site="cw"] :is(.site-header,.article-mast):not(#_){background:var(--w-band)!important;color:#fff!important;border:0!important;box-shadow:0 0 0 100vmax var(--w-band)!important;clip-path:inset(0 -100vmax)!important}
+:root[data-site="cw"] :is(.site-header,.article-mast) :is(a,span,strong,p,div,b):not(#_){color:#fff!important;background:transparent!important;border-color:rgba(255,255,255,.2)!important}
+:root[data-site="cw"] :is(.topbar,.topbar p,.wordmark-tagline,.article-brand span,.masthead-note):not(#_){color:var(--w-band-muted)!important}
+:root[data-site="cw"] .topbar:not(#_){border-bottom:1px solid rgba(255,255,255,.15)!important}
+:root[data-site="cw"] .stance-label:not(#_){color:var(--w-hl)!important}
+:root[data-site="cw"] .masthead-note strong:not(#_){color:#fff!important}
+:root[data-site="cw"] .wordmark-title:not(#_){color:#fff!important}
+:root[data-site="cw"] .main-nav:not(#_){background:var(--w-band-2)!important;box-shadow:0 0 0 100vmax var(--w-band-2)!important;clip-path:inset(0 -100vmax)!important;border:0!important;border-top:1px solid rgba(255,255,255,.12)!important}
+:root[data-site="cw"] .main-nav a:not(#_){color:#fff!important;font:700 .95rem/1.4 var(--w-sans)!important;text-decoration:none!important}
+:root[data-site="cw"] :is(.main-nav,.article-mast nav) a:hover:not(#_){text-decoration:underline!important;text-underline-offset:.3em}
+:root[data-site="cw"] .article-mast:not(#_){padding-top:.8rem!important;padding-bottom:.8rem!important}
+:root[data-site="cw"] .article-brand strong:not(#_){font:800 1.35rem/1.1 var(--w-serif)!important;color:#fff!important}
+:root[data-site="cw"] .article-mast nav [aria-current]:not(#_){color:var(--w-hl)!important;font-weight:700}
+:root[data-site="cw"] .article-mast .lang-switch:not(#_){border:1px solid rgba(255,255,255,.5)!important;border-radius:3px;padding:.15rem .55rem!important}
+:root[data-site="cw"] :is(.site-header,.article-mast) a:focus-visible{outline-color:var(--w-hl)!important}
+/* Section front headings with a thick navy rule. */
+:root[data-site="cw"] .section-heading:not(#_){border-top:4px solid var(--w-band)!important;padding-top:.6rem!important}
+:root[data-site="cw"] .section-heading h2:not(#_){font:800 1.6rem/1.2 var(--w-serif)!important}
+/* Lead story gets a light panel; the rest form a ruled grid. */
+:root[data-site="cw"] .front-page .lead-article:first-of-type:not(#_){background:var(--w-sunk)!important;padding:clamp(18px,3vw,32px)!important;border:0!important}
+:root[data-site="cw"] .front-page .lead-article:first-of-type h3:not(#_){font-size:clamp(1.8rem,1.2rem + 2.2vw,2.8rem)!important}
+:root[data-site="cw"] .front-page .lead-article h3 a:not(#_){color:var(--w-ink)!important;text-decoration:none!important}
+:root[data-site="cw"] .front-page .lead-article h3 a:hover:not(#_){text-decoration:underline!important}
+@media (prefers-color-scheme:dark){:root[data-site="cw"] .front-page .lead-article:first-of-type:not(#_){background:var(--w-sunk)!important}}
