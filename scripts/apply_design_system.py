@@ -19,8 +19,11 @@ def apply(path: pathlib.Path) -> bool:
         return False
     original = html
     rel = os.path.relpath(ROOT / "assets/design/newsroom.css", path.parent).replace(os.sep, "/")
-    html = LINK_RE.sub("", html)
-    html = html.replace("</head>", f'<link rel="stylesheet" href="{rel}?v={VERSION}"></head>', 1)
+    link = f'<link rel="stylesheet" href="{rel}?v={VERSION}">'
+    if LINK_RE.search(html):
+        html = LINK_RE.sub(link, html, count=1)  # keep its place (build_seo.py may move blocks)
+    else:
+        html = html.replace("</head>", link + "</head>", 1)
     m = re.search(r"<html\b[^>]*>", html, re.I)
     if m and "data-site=" not in m.group(0):
         html = html[: m.start()] + m.group(0)[:-1] + ' data-site="cw">' + html[m.end():]
