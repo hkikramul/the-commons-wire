@@ -1,3 +1,7 @@
+# Owner decision — 21 December 2026: legacy archive only
+
+The Commons Wire is no longer a separate active publication or an independent maintenance obligation. New reporting, analysis, opinion and other public-interest writing are published only under East Bengal Renaissance at https://hkikramul.github.io/east-bengal-renaissance/. Preserve all historic files, URLs, attribution, editorial classifications and existing editions; do not generate missing translations or new articles here. Its collection is now included in the EBR consolidated archive at https://hkikramul.github.io/east-bengal-renaissance/archive-en.html#news. Earlier independent routing and cadence instructions below are superseded. Preservation and corrections remain as needed; no new publication quota or schedule.
+
 # The Commons Wire: English-first, with Bangla editions
 
 Scope (owner decision, 9 December 2026): The Commons Wire publishes working-class political news only: reporting, news analysis, editorials and opinion on current politics, fact-checks and labelled satire. Research essays, critiques of books and essays, and history go to East Bengal Renaissance (https://hkikramul.github.io/east-bengal-renaissance/); natural science goes to East Bengal Bijnan Parishad (https://hkikramul.github.io/bijnan-parishad/). Pieces moved out leave a forwarding page at their old URL.
